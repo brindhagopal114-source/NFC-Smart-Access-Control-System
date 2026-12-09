@@ -124,25 +124,17 @@ Its responsibilities include:
 
 ### 🔧 Complete System Setup
 
-![Complete System Setup](images/complete_system_setup.jpeg)
-
 The complete prototype integrates the ESP32 controller with the PN532 NFC reader for contactless student identification.
 
 ### 🪪 NFC Card Scanning
-
-![NFC Card Scanning](images/nfc_card_scanning.jpeg)
 
 The PN532 module reads the NFC card UID and sends the identification information to the ESP32 for processing.
 
 ### 🤖 Chatbot Interface
 
-![Chatbot Interface](images/chatbot_interface.jpeg)
-
 The Python-based chatbot provides an interactive software interface to support hostel exit management and permission-related communication.
 
 ### 🖥️ System Output
-
-![System Output](images/system_output.jpeg)
 
 The system processes NFC authentication information and supports the hostel access management workflow.
 
